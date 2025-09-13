@@ -103,14 +103,6 @@ SwayamApp/
 
 ---
 
-## 🎯 Perfect For
-
-* 🎓 **Academic Projects** – Showcasing Java + DSA concepts
-* 💼 **Professional Use** – Educational institutions, HR departments
-* 🏆 **Portfolio Showcase** – Professional UI + real-world application
-
----
-
 ## 💡 Usage Guide
 
 1. Launch `RUN_PRO.bat`
